@@ -1,0 +1,8 @@
+http://localhost:3000
+Servidor Activo
+
+http://localhost:3000/saludo
+Hola Comunidad
+
+http://localhost:3000/mensaje/juan
+Hola juan
